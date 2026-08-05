@@ -53,11 +53,6 @@ At **Ford's Porting Center** I program-manage **100+ legacy-to-modern migrations
 
 ### 📊 GitHub
 
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=simeptk&show_icons=true&hide_border=true&title_color=0ea5a4&icon_color=6c63ff" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=simeptk&layout=compact&hide_border=true&title_color=0ea5a4" />
-</p>
-
 ---
 
 <p align="center"><i>📍 Chennai, India · Open to leadership, architecture, AI/platform, and hands-on roles.</i></p>
