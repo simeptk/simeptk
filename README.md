@@ -5,7 +5,7 @@
 -->
 
 <h1 align="center">Hi, I'm Kumaran P T 👋</h1>
-<p align="center"><b>Technical Program Manager · Modernization &amp; AI Engineering</b></p>
+<p align="center"><b>Solution &amp; Modernization Architect · Legacy → Cloud-Native · AI-Accelerated</b></p>
 <p align="center"><i>Practitioner who also leads — 30 years turning legacy systems into cloud-native, AI-accelerated platforms.</i></p>
 
 <p align="center">
@@ -19,7 +19,7 @@
 
 ### 🚀 What I do
 
-At **Ford's Porting Center** I program-manage **100+ legacy-to-modern migrations** while building the **51-tool AI MCP server** that automates them — cutting operational cost **~40%** and deployment time **~50%**.
+At **Ford's Porting Center** I architect and lead **100+ legacy-to-modern migrations** while building the **51-tool AI MCP server** that automates them — cutting operational cost **~40%** and deployment time **~50%**.
 
 | Domain | In one line |
 | --- | --- |
